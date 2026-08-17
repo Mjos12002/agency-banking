@@ -46,11 +46,11 @@ fun SignIn(navController: NavController){
     Column(
         Modifier
             .fillMaxSize()
-            .background(Color(0xFFEDEDED))
-            .statusBarsPadding()
+            .background(Color(0xFFF1F1F1))
     ) {
         Column(
-            modifier = Modifier.fillMaxSize()
+            modifier = Modifier
+                .fillMaxSize()
         ) {
             Box(
                 modifier = Modifier
@@ -64,14 +64,17 @@ fun SignIn(navController: NavController){
                     SignInForm()
             }
             }
-            Row {
+            Row(
+                modifier = Modifier.background(Color.Black)
+            ) {
                 Text(
                     "v 0.1",
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(3.dp),
-                    color = Color(0xFF856D01),
-                    textAlign = TextAlign.Center,
+                        .padding(3.dp)
+                        .background(Color(0xFF07071E)),
+                    color = Color(0xFFEAC002),
+                    textAlign = TextAlign.End,
                 )
             }
         }
@@ -125,7 +128,7 @@ fun SignInForm() {
             )
         )
         Spacer(
-            modifier = Modifier.padding(5.dp)
+            modifier = Modifier.padding(15.dp)
         )
         TextField(
             value = passwordState,
@@ -149,7 +152,7 @@ fun SignInForm() {
 
 
         Spacer(
-            modifier = Modifier.padding(10.dp)
+            modifier = Modifier.padding(20.dp)
         )
 
         Button(
